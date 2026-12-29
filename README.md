@@ -1,65 +1,53 @@
-<img align="right" src="./badge-logo-spin.svg" width="160" alt="Shah Rishabh spinning badge"/>
-<img align="left" src="./badge-logo-spin.svg" width="160" alt="Shah Rishabh spinning badge"/>
-<br/><br/><br/>
-<div align="center">
-<h3>Web Developer &nbsp;·&nbsp; B.Sc. IT (Honours)</h3>
-
-<br/><br/>
-<img src="https://img.shields.io/badge/👋_Open_to_Work-000000?style=flat-square&labelColor=000000&color=F5A623"/>
-<img src="https://img.shields.io/badge/🚀_Open_Source-000000?style=flat-square&labelColor=000000&color=F5A623"/>
-<img src="https://img.shields.io/badge/📍_Gujarat,_India-000000?style=flat-square&labelColor=000000&color=F5A623"/>
-<br/><br/>
-<a href="https://rishabh-shah-portfolio.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-F5A623?style=for-the-badge&logo=netlify&logoColor=black"/></a>
-<a href="https://github.com/shahrishabh1513-jsk" target="_blank"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/rishabh-alpeshabhai-shah-91b9072a6/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F5A623"/></a>
-<a href="mailto:shahrishu1515@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=F5A623"/></a>
-<a href="https://www.instagram.com/rishabh_shah15/" target="_blank"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=F5A623"/></a>
-<a href="https://www.facebook.com/rishabh.a.shah.1" target="_blank"><img src="https://img.shields.io/badge/Facebook-000000?style=for-the-badge&logo=facebook&logoColor=F5A623"/></a>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:F5A623&height=4&section=header"/>
-
-<table align="center">
-<tr>
-<td align="center" width="25%"><sub>YEARS LEARNING</sub><br><b>3+</b></td>
-<td align="center" width="25%"><sub>PROJECTS BUILT</sub><br><b>15+</b></td>
-<td align="center" width="25%"><sub>DEGREE</sub><br><b>B.Sc. IT (Hons)</b></td>
-<td align="center" width="25%"><sub>CURIOSITY</sub><br><b>∞</b></td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5A623,100:000000&height=4&section=header"/>
-
-## 🚀 About Me
-
-I'm a passionate 4th Year B.Sc. IT (Honours) student at P. P. Savani University, building responsive, high-performance web applications with clean UI/UX and scalable design. I love turning ideas into real digital products — and I'm currently diving deeper into AR/VR and Image Processing to push what's possible on the web.
-
-* 🔭 Working on: HyFun Foods – Corporate Website
-* 🌱 Learning: HTML · CSS · JS · PHP · WordPress · Lens Studio · Image Processing
-* 👯 Collaborate on: Student Attendance Management System
-* 🤝 Need help with: Caria
-* 📄 Portfolio: [rishabh-shah-portfolio.netlify.app](https://rishabh-shah-portfolio.netlify.app/)
-* 📫 Email: shahrishu1515@gmail.com
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:F5A623&height=4&section=header"/>
-
-## 🛠️ Tech Stack
-
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,c,cpp,python,wordpress,git,github,vscode" />
+  <a href="https://rishabh-shah-portfolio.netlify.app/"><picture><source media="(max-width: 600px)" srcset="./rishabh-shah-mobile.svg"><img src="./rishabh-shah.svg" width="100%" alt="Rishabh Shah • Web developer in Gujarat, India • Open to work"></picture></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5A623,100:000000&height=4&section=header"/>
-
-## 📊 GitHub Stats
-
-
-
 <p align="center">
-<img width="60%" src="https://streak-stats.demolab.com?user=shahrishabh1513-jsk&theme=dark&hide_border=true&background=0D1117&ring=F5A623&fire=F5A623&currStreakLabel=F5A623&cache_seconds=86400" alt="GitHub Streak" />
+  <a href="https://rishabh-shah-portfolio.netlify.app/"><img src="./links/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://github.com/shahrishabh1513-jsk?tab=repositories"><img src="./links/repos.svg" alt="Browse my projects on GitHub"></a>
+  <a href="https://www.linkedin.com/in/rishabh-alpeshabhai-shah-91b9072a6/"><img src="./links/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:shahrishu1515@gmail.com"><img src="./links/email.svg" alt="Email me"></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:F5A623&height=4&section=header"/>
+Hi, I’m **Rishabh Shah**, a fourth-year **B.Sc. IT (Honours)** student at **P. P. Savani University**. I’ve spent **3+ years** learning web development and built **15+ projects**, including a QR code attendance system.
 
+## <img src="./section-work.svg" width="24" alt=""> Featured projects
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:F5A623&height=100&section=footer"/>
+<p align="center">
+  <a href="https://github.com/shahrishabh1513-jsk/StaySmart-AI"><img src="./projects/staysmart-ai.svg" width="360" alt="StaySmart AI • Hotel booking with room suggestions • View repository"></a>
+  <a href="https://github.com/shahrishabh1513-jsk/RT-Taxi-Services"><img src="./projects/rt-taxi.svg" width="360" alt="RT Taxi Services • Ride booking for Vadodara • View repository"></a>
+</p>
+
+For my final-year project, **StaySmart AI**, I’m exploring how to recommend hotel rooms based on a guest’s budget, group size and preferred amenities. I’m also working on the **HyFun Foods** corporate website.
+
+## <img src="./section-stack.svg" width="24" alt=""> Tech stack
+
+<p align="center">
+  <img src="./stack/web.svg" alt="HTML, CSS, JavaScript, PHP">
+  <img src="./stack/code.svg" alt="Python, C, C++, MySQL">
+  <img src="./stack/tools.svg" alt="WordPress, Git, GitHub, VS Code">
+</p>
+
+Beyond the web, I’m experimenting with hand tracking in **Lens Studio** and using **Python** for image processing and number plate recognition.
+
+<details>
+  <summary><b>View my GitHub streak</b></summary>
+  <p align="center">
+    <a href="https://github.com/shahrishabh1513-jsk"><img src="https://streak-stats.demolab.com?user=shahrishabh1513-jsk&amp;theme=dark&amp;hide_border=true&amp;background=17132C&amp;ring=FFB02D&amp;fire=FF8265&amp;currStreakLabel=FFB02D&amp;sideLabels=F8F4FF&amp;dates=DAD0EB&amp;cache_seconds=86400" width="495" alt="GitHub streak for shahrishabh1513-jsk"></a>
+  </p>
+  <p align="center"><a href="https://github.com/shahrishabh1513-jsk">View activity on GitHub</a></p>
+</details>
+
+## <img src="./section-mail.svg" width="24" alt=""> Let’s connect
+
+I’m open to **web development roles** and **open-source collaborations**. If you’d like to work on the **Student Attendance Management System** or help with **Caria**, write to [shahrishu1515@gmail.com](mailto:shahrishu1515@gmail.com).
+
+<p align="center">
+  <a href="https://github.com/shahrishabh1513-jsk"><img src="./links/github.svg" alt="GitHub"></a>
+  <a href="https://www.instagram.com/rishabh_shah15/"><img src="./links/instagram.svg" alt="Instagram"></a>
+  <a href="https://www.facebook.com/rishabh.a.shah.1"><img src="./links/facebook.svg" alt="Facebook"></a>
+</p>
+
+<p align="center">
+  <img src="./nightfall.svg" width="100%" alt="">
+</p>
